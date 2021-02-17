@@ -1,5 +1,3 @@
-# Case Conventions:
-
 * Component Names    - `PascalCase`
 * Classes            - `PascalCase`
 * Functions          - `camelCase`
