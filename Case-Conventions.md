@@ -7,7 +7,7 @@
 * gql Nodes          - `camelCase`
 
 
-* <html tags>        - `kebab-case`
+* html tags          - `kebab-case`
 * html attributes    - `kebab-case`
 * props              - `camelCase`
 * html refs          - `kebab-case`
