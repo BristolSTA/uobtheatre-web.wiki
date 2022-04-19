@@ -2,7 +2,7 @@ The UOBTheatre frontend includes publicity screen functionality that provides we
 
 The publicity screen:
 * Will show details of upcoming productions on a slide-show basis
-* Provides specialized screens for when a performance is currently active (e.g. when doors are close to opening, whilst doors are opening, etc)
+* Provides specialized screens for when a performance is currently active (e.g. when doors are close to opening, whilst doors are open, etc)
 * Refresh their data automatically every 2 hours
 
 ## Usage
