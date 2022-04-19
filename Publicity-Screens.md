@@ -15,6 +15,7 @@ By default, publicity screens (when no performance is active) will show a slide-
 
 ## Example Screens
 Note that these are all rendered in the code - they might have changed/not be up to date, and are for illustrative purposes only
+
 <img src="https://user-images.githubusercontent.com/17804618/164093312-dfba15fc-8b56-4b9e-a32f-4472bfc9413b.png" width="600">
 <img src="https://user-images.githubusercontent.com/17804618/164094514-6890d633-66cb-4d59-b1eb-f8eaef29e19e.png" width="600">
 <img src="https://user-images.githubusercontent.com/17804618/164094786-8594d6d1-94f2-4a39-9bcd-c1269270060e.png" width="600">
