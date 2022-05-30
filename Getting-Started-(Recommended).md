@@ -22,6 +22,7 @@ _Where to make an account?:_ https://github.com/signup
 # Part 1: Getting the project
 ## Familiarising yourself with the terminal
 Each operating system comes with its own terminal. Linux and MacOS come pre-installed with a "Terminal" program, whereas Windows has Command Prompt and Powershell. For Linux and MacOS, you are fine to use the default Terminal app, or any other you wish, but for Windows we recommend you download Windows Terminal (https://apps.microsoft.com/store/detail/windows-terminal/9N0DX20HK701?hl=en-gb&gl=GB). This provides an experience similar to the Linux/MacOS equivilant that is much nicer that Command Prompt. You can install it from the Microsoft Store on your PC. Once downloaded, create a new tab at the top for your WSL2 install:
+
 ![image](https://user-images.githubusercontent.com/17804618/170998195-2aeaf356-e72f-409e-a816-30511ae0637d.png)
 
 
