@@ -4,8 +4,8 @@
 2. `yarn codegen`
 
 In component:
-```js
-<script setup>
+```ts
+<script setup lang="ts">
 import { use<queryName>Query } from '@/graphql/codegen/operations`
 
 const { result } = useHomepageUpcomingProductionsQuery(); // NB: result is a ref. Access the data using result.value.data
@@ -21,8 +21,8 @@ https://github.com/BristolSTA/uobtheatre-web/blob/feat/nuxt3/pages/index.vue#L12
 2. `yarn codegen`
 
 In component:
-```js
-<script setup>
+```ts
+// <script setup lang="ts">
 import { <queryName>Document, <queryName>Query, <queryName>QueryVariables} from '@/graphql/codegen/operations`
 
 const { data } = await useAsyncQuery<<queryName>Query>(
