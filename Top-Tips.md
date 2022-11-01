@@ -23,11 +23,11 @@ https://github.com/BristolSTA/uobtheatre-web/blob/feat/nuxt3/pages/index.vue#L12
 In component:
 ```js
 <script setup>
-import { <queryName>Document, <queryName>Query, <queryName>QueryVariabvles} from '@/graphql/codegen/operations`
+import { <queryName>Document, <queryName>Query, <queryName>QueryVariables} from '@/graphql/codegen/operations`
 
 const { data } = await useAsyncQuery<<queryName>Query>(
   <queryName>Document,
-  { foo: 'bar' } as <queryName>QueryVariabvles
+  { foo: 'bar' } as <queryName>QueryVariables
 );
 ...
 ```
